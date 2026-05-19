@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #FF6B9D;
+  --color-brand-light: #FF99BD;
+  --color-brand-dark: #E65082;
+  --color-peach: #FFB088;
+  --color-mint: #7DD8B6;
+  --color-warning: #FFD93D;
+  --color-danger: #FF7B7B;
+  --color-bg-cream: #FFF9F5;
+  --color-text-main: #3D2C5C;
+  --color-text-sub: #8B7B95;
+  --color-border-pastel: #FFE5EC;
+
+  --font-sans: "Sarabun", ui-sans-serif, system-ui, sans-serif;
+  
+  --shadow-pastel: 0 10px 25px -5px rgba(255, 107, 157, 0.15), 0 8px 10px -6px rgba(255, 107, 157, 0.1);
+}
+
+body {
+  background-color: var(--color-bg-cream);
+  color: var(--color-text-main);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Scrollbar for pastel look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-pastel);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-light);
+}
+
+/* Base styles for drag and drop to prevent unwanted text selection */
+.dnd-item-dragging {
+  opacity: 0.5;
+}
